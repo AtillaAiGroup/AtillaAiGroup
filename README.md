@@ -14,16 +14,17 @@
 
 ---
 
-We build AI systems that work on real Persian data — contracts, invoices,
-medical and industrial records — where generic English-first tooling breaks:
-Arabic/Persian code-point mixing, ZWNJ, Jalali dates, checksum-validated
-identifiers, and evaluation protocols that must survive peer review.
+**AtillAI** is an AI company building production systems that work on real
+Persian data — contracts, invoices, medical and industrial records — where
+generic English-first tooling breaks: Arabic/Persian code-point mixing, ZWNJ,
+Jalali dates, checksum-validated identifiers, and evaluation protocols that
+must survive peer review.
 
-Led by **Dr. Mahdi Pourabdollah**, AtillAI delivers research-grade engineering
-across artificial intelligence, disease-detection models, machine learning,
-deep learning, reinforcement learning, statistics and data science:
-tested, reproducible, and honest about its limits. No inflated claims —
-code, tests and documented limitations speak for themselves.
+We deliver research-grade engineering across artificial intelligence,
+disease-detection models, machine learning, deep learning, reinforcement
+learning, statistics and data science: tested, reproducible, and honest
+about its limits. No inflated claims — code, tests and documented
+limitations speak for themselves.
 
 > **Open to projects & collaboration** — AI/RAG systems, disease detection &
 > medical AI, ML/DL/RL models, statistics and data science.
@@ -100,31 +101,34 @@ Small, focused, Persian-first (RTL) applications — built, tested and shipped:
 `OCR / Document AI` · `Statistics & calibration` · `FastAPI` · `TypeScript` ·
 `GitHub Actions CI` · `pytest`
 
-## 📊 On GitHub
+## ℹ️ About AtillAI
 
-- Public repositories across AI, medical AI, ML and Persian products —
-  browse them all in the [Repositories tab](https://github.com/AtillaAiGroup?tab=repositories)
-- Flagship projects ship with tests, CI, Discussions and documented limitations
-- Contribution activity is shown in the graph below this profile
+AtillAI (شرکت هوش مصنوعی فردیس داده‌پردازان آتیلا) is based in Tabriz, Iran,
+and was founded by Dr. Mahdi Pourabdollah. The company builds Persian-first,
+research-grade AI for language, documents, medical data and decision-making.
 
-## 🤝 Work with us
+## 🤝 Work with us — سفارش پروژه و همکاری
 
 Have Persian documents, medical/clinical data, or a product idea that generic
-AI tools handle poorly?
+AI tools handle poorly? We accept project orders, consulting and research
+collaboration:
 
 1. **Tell us the problem** — via [atillai.ir](https://atillai.ir) or mahdi.pourabdollah@atillai.ir
 2. **We scope honestly** — feasibility, data needs, evaluation plan and limits up front
 3. **We build & validate** — tested code, reproducible results, documented trade-offs
 
-Research collaboration, consulting and product development are all welcome.
+## 📬 Contact — تماس
 
-## 📬 Contact
-
-- 🌐 Website: [atillai.ir](https://atillai.ir)
-- ✉️ Email: mahdi.pourabdollah@atillai.ir
-- 💼 LinkedIn: [Dr. Mahdi Pourabdollah](https://www.linkedin.com/in/dr-mahdi-pourabdollah-89191516b/)
-- 🎓 ORCID: [0009-0007-4768-1068](https://orcid.org/0009-0007-4768-1068)
-- 📍 Tabriz, Iran (Asia/Tehran)
+| Channel | Link |
+|---|---|
+| 🌐 Website / سایت | [atillai.ir](https://atillai.ir) |
+| ✉️ Work email / ایمیل کاری | [mahdi.pourabdollah@atillai.ir](mailto:mahdi.pourabdollah@atillai.ir) |
+| 💼 LinkedIn | [linkedin.com/in/dr-mahdi-pourabdollah-89191516b](https://www.linkedin.com/in/dr-mahdi-pourabdollah-89191516b/) |
+| 🎨 Twine | [twine.net/mahdipourabdollah](https://www.twine.net/mahdipourabdollah) |
+| 🎓 ORCID | [0009-0007-4768-1068](https://orcid.org/0009-0007-4768-1068) |
+| 📚 Zenodo (DOI) | [10.5281/zenodo.25132274](https://doi.org/10.5281/zenodo.25132274) |
+| 🐙 GitHub | [github.com/AtillaAiGroup](https://github.com/AtillaAiGroup) |
+| 📍 Location | Tabriz, Iran (Asia/Tehran) |
 
 ---
 
