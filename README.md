@@ -8,6 +8,7 @@
 
 [![Website](https://img.shields.io/badge/atillai.ir-orange?style=for-the-badge)](https://atillai.ir)
 [![Focus](https://img.shields.io/badge/Persian%20AI%20·%20Document%20AI%20·%20ML-blue?style=for-the-badge)](https://atillai.ir)
+[![Contact](https://img.shields.io/badge/Start%20a%20project-Contact%20us-success?style=for-the-badge)](https://atillai.ir)
 
 </div>
 
@@ -19,48 +20,78 @@ Arabic/Persian code-point mixing, ZWNJ, Jalali dates, checksum-validated
 identifiers, and evaluation protocols that must survive peer review.
 
 Led by **Dr. Mahdi Pourabdollah**, AtillAI delivers research-grade engineering:
-every system ships with tests, measured (not marketed) metrics, and honest
-documentation of its limits.
+tested, reproducible, and honest about its limits. No inflated claims —
+code, tests and documented limitations speak for themselves.
 
-## Flagship open-source projects
+> **Open to projects & collaboration** — Persian LLM/RAG systems, Document AI/OCR,
+> medical AI, and rigorous ML evaluation. Start at **[atillai.ir](https://atillai.ir)**
+> or write to **mahdi.pourabdollah@atillai.ir**.
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**persian-rag-toolkit**](https://github.com/AtillaAiGroup/persian-rag-toolkit) | Persian RAG building blocks: normalisation, sentence-aware chunking, hybrid BM25 + dense retrieval (RRF), citation-grounded answers that refuse without evidence | Python, zero-dep core |
-| [**document-ai-fa**](https://github.com/AtillaAiGroup/document-ai-fa) | OCR post-processing for Persian documents: cleanup + validated extraction (Jalali dates, amounts, کد ملی checksum, sheba/IBAN mod-97) with confidence scores | Python, zero-dep |
-| [**persian-name-intelligence**](https://github.com/AtillaAiGroup/persian-name-intelligence) | Gender & origin classification for Persian first names; dictionary-first hybrid with a from-scratch character n-gram Naive Bayes | Python, zero-dep |
-| [**tabular-ml-benchmark-fa**](https://github.com/AtillaAiGroup/tabular-ml-benchmark-fa) | Rigorous tabular ML evaluation: nested CV, calibration (ECE/Brier), McNemar + paired-bootstrap inference, leakage guards | Python, scikit-learn |
+## 🔬 Flagship open source
 
-Each repository is a complete, tested, MIT-licensed package — usable as-is.
-The commercial layer (fine-tuned models, hosted APIs, on-premise deployment,
-registry-scale data) is described in each repo's *Production version* section.
+| Project | What it does |
+|---|---|
+| [**persian-rag-toolkit**](https://github.com/AtillaAiGroup/persian-rag-toolkit) | Production-grade Persian RAG: normalization, hybrid retrieval, reranking and evaluation for Persian corpora |
+| [**document-ai-fa**](https://github.com/AtillaAiGroup/document-ai-fa) | Persian Document AI: OCR cleanup, Jalali dates, checksum-validated national IDs, IBANs and invoices |
+| [**persian-name-intelligence**](https://github.com/AtillaAiGroup/persian-name-intelligence) | Persian name parsing, normalization and identity matching for real-world records |
+| [**tabular-ml-benchmark-fa**](https://github.com/AtillaAiGroup/tabular-ml-benchmark-fa) | Leakage-safe tabular ML benchmarking with honest baselines and reproducible evaluation |
 
-## What we do
+## 📱 Practical Persian apps
 
-- **Persian LLM systems** — RAG over contracts/documents, chatbots, voice
-  (Persian speech-to-text), document intelligence
-- **Document AI** — OCR, structured extraction, validation workflows for
-  financial, legal and medical documents
-- **Machine learning & statistics** — tabular ML with defensible evaluation,
-  medical AI, forecasting, model audits
-- **Product engineering** — AI applications and APIs, from prototype to
-  deployed system
+Small, focused, Persian-first (RTL) applications — built, tested and shipped:
 
-## Tech stack
+| App | Purpose |
+|---|---|
+| [**shop-ledger-fa**](https://github.com/AtillaAiGroup/shop-ledger-fa) | Shop ledger / دفتر حساب فروشگاه — sales, debts and daily accounts |
+| [**study-planner-fa**](https://github.com/AtillaAiGroup/study-planner-fa) | Study planner / برنامه‌ریز مطالعه — planning and tracking study sessions |
+| [**crm-lite-fa**](https://github.com/AtillaAiGroup/crm-lite-fa) | Lightweight CRM / مدیریت مشتری — contacts, follow-ups and pipelines |
+| [**expense-tracker-fa**](https://github.com/AtillaAiGroup/expense-tracker-fa) | Expense tracker / مدیریت هزینه — personal and small-business expenses |
 
-`Python` · `PyTorch` · `scikit-learn` · `LLM / RAG` · `OCR / Document AI` ·
-`NLP (Persian)` · `TypeScript` · `Statistical modelling`
+## 🧠 What we do
 
-## Work with us
+- **Persian LLM & RAG** — retrieval, grounding and evaluation on Persian corpora
+- **Document AI** — OCR, layout, extraction and validation for Persian documents
+- **Medical AI** — imaging and clinical-data models with rigorous validation
+- **ML engineering** — leakage-safe pipelines, benchmarks and reproducible experiments
+- **Persian-first products** — RTL interfaces, Jalali calendars, local data formats
 
-Production versions, enterprise deployment and research collaboration:
-**[atillai.ir](https://atillai.ir)**
+## 🛠️ Tools & stack
+
+`Python` · `PyTorch` · `scikit-learn` · `Transformers / LLMs` · `RAG & vector search` ·
+`OCR / Document AI` · `FastAPI` · `TypeScript` · `React` · `GitHub Actions CI` · `pytest`
+
+## 📊 On GitHub
+
+- **37 public repositories** — browse them all in the [Repositories tab](https://github.com/AtillaAiGroup?tab=repositories)
+- Flagship projects ship with tests, CI and documented limitations
+- Contribution activity is shown in the graph below this profile
+
+## 🤝 Work with us
+
+Have Persian documents, data or a product idea that generic AI tools handle poorly?
+
+1. **Tell us the problem** — via [atillai.ir](https://atillai.ir) or mahdi.pourabdollah@atillai.ir
+2. **We scope honestly** — feasibility, data needs, evaluation plan and limits up front
+3. **We build & validate** — tested code, reproducible results, documented trade-offs
+
+Research collaboration, consulting and product development are all welcome.
+
+## 📬 Contact
+
+- 🌐 Website: [atillai.ir](https://atillai.ir)
+- ✉️ Email: mahdi.pourabdollah@atillai.ir
+- 💼 LinkedIn: [linkedin.com/in/mahdi-pourabdollah](https://www.linkedin.com/in/mahdi-pourabdollah/)
+- 🎓 ORCID: [0009-0007-4768-1068](https://orcid.org/0009-0007-4768-1068)
+- 📍 Tabriz, Iran (Asia/Tehran)
 
 ---
 
-<div align="center">
+<div dir="rtl" align="right">
 
-**آتیلا** — سامانه‌های هوش مصنوعی برای زبان فارسی، اسناد و داده‌های واقعی.
-نسخه‌های سازمانی و همکاری پژوهشی از طریق [atillai.ir](https://atillai.ir)
+**آتیلا (AtillAI)** — شرکت هوش مصنوعی فردیس داده‌پردازان آتیلا، تبریز.
+ما سامانه‌های هوش مصنوعی تولیدی برای زبان فارسی می‌سازیم: مدل‌های زبانی و RAG فارسی،
+هوش مصنوعی اسناد و OCR، هوش مصنوعی پزشکی و یادگیری ماشین دقیق و قابل‌بازتولید.
+برای سفارش پروژه، مشاوره یا همکاری پژوهشی از طریق [atillai.ir](https://atillai.ir)
+یا ایمیل mahdi.pourabdollah@atillai.ir در تماس باشید.
 
 </div>
