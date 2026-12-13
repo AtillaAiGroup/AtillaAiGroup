@@ -14,6 +14,16 @@
 
 ---
 
+## ⭐ Flagship & special repositories
+
+- [**trading-bot-backtester**](https://github.com/AtillaAiGroup/trading-bot-backtester) — Event-driven trading-bot backtester with seven strategies, a Q-learning RL agent, risk management, and realistic costs.
+- [**time-series-forecasting-lab**](https://github.com/AtillaAiGroup/time-series-forecasting-lab) — From-scratch forecasting lab: ETS/Holt-Winters, Theta, Croston, AR/ARIMA-lite, lag-ridge, and conformal intervals, all tested.
+- [**awesome-persian-ai**](https://github.com/AtillaAiGroup/awesome-persian-ai) — Curated, link-verified resources for Persian/Farsi NLP, LLMs, speech, OCR, datasets, and evaluation.
+- [**ml-statistics-cookbook-fa**](https://github.com/AtillaAiGroup/ml-statistics-cookbook-fa) — Persian cookbook of 28 tested ML & statistics recipes in pure stdlib Python: bootstrap, conformal prediction, calibration, and more.
+- [**persian-rag-benchmark**](https://github.com/AtillaAiGroup/persian-rag-benchmark) — Original Persian RAG QA dataset (74 questions) with a BM25 baseline and retrieval/answer evaluation.
+- [**QNNRegressorfor-Predictive-Analysis-of-Target-Variable**](https://github.com/AtillaAiGroup/QNNRegressorfor-Predictive-Analysis-of-Target-Variable) — Variational quantum neural-network regressor in pure Python, with an exact statevector simulator — no quantum SDK needed.
+- [**avaledger-android**](https://github.com/AtillaAiGroup/avaledger-android) — Offline Persian voice finance for Android: speak تومان commands, confirm, and keep the ledger on-device.
+
 **AtillAI** is an AI company building production systems that work on real
 Persian data — contracts, invoices, medical and industrial records — where
 generic English-first tooling breaks: Arabic/Persian code-point mixing, ZWNJ,
