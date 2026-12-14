@@ -14,6 +14,20 @@
 
 ---
 
+
+
+## ⭐ Research code — statistics × modern ML
+Paper-style, Colab-runnable implementations built from scratch (zero-dependency Python, tested, CI green), each with measured results and architecture visuals at the top of its README.
+| Project | What it implements | Measured result |
+|---|---|---|
+| [**hybrid-forecasting**](https://github.com/AtillaAiGroup/hybrid-forecasting) | GBDT, LSTM (manual BPTT), PatchTST-lite, N-BEATS, DeepAR-lite, TFT-lite + ridge stacking and split-conformal intervals | Stack MASE **0.240**; 90% conformal coverage **0.918** |
+| [**quantum-regression**](https://github.com/AtillaAiGroup/quantum-regression) | Variational quantum regressor (data re-uploading, parameter-shift), ZZ/IQP quantum-kernel ridge, hybrid quantum–classical ensemble, noise & barren-plateau diagnostics | Hybrid test R² **0.954–0.981**; no quantum-advantage claim |
+| [**conformal-prediction**](https://github.com/AtillaAiGroup/conformal-prediction) | Split / Mondrian / CV+ / jackknife+ / APS / RAPS / EnbPI / ACI, weighted covariate shift | α=0.10 coverage **0.920**; weighted shift 0.840 → **0.920** |
+| [**offline-reinforcement-learning**](https://github.com/AtillaAiGroup/offline-reinforcement-learning) | BC, offline DQN, CQL-lite, IQL-lite, TD3+BC-lite, off-policy evaluation (WIS/FQE) | GridWorld IQL **8.59** (success 0.93), best of the suite |
+| [**diffusion-flow-matching**](https://github.com/AtillaAiGroup/diffusion-flow-matching) | DDPM, DDIM, score matching + Langevin, classifier-free guidance, rectified flow + reflow, EMA | Two-moons DDIM-20 MMD² **0.0018**; mode coverage **1.00** |
+![Hybrid forecasting — measured results](https://raw.githubusercontent.com/AtillaAiGroup/hybrid-forecasting/main/docs/assets/results.svg)
+![Quantum regression — measured results](https://raw.githubusercontent.com/AtillaAiGroup/quantum-regression/main/docs/assets/results.svg)
+
 ## ⭐ Flagship & special repositories
 
 - [**trading-bot-backtester**](https://github.com/AtillaAiGroup/trading-bot-backtester) — Event-driven trading-bot backtester with seven strategies, a Q-learning RL agent, risk management, and realistic costs.
